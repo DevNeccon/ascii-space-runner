@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ASCII Space Runner</title>
+
+    <!-- Monospace font (used for ASCII games) -->
+    <style>
+      body {
+        margin: 0;
+        background: #000;
+        color: #0f0;
+        font-family: Consolas, "Courier New", monospace;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+
+      #container {
+        text-align: center;
+      }
+
+      #screen {
+        white-space: pre;
+        line-height: 1.1;
+        font-size: 14px;
+        user-select: none;
+      }
+
+      #hint {
+        margin-top: 8px;
+        font-size: 12px;
+        color: #888;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="container">
+      <pre id="screen">Loading...</pre>
+      <div id="hint">
+        Use ↑ ↓ or W S to move · Refresh to restart
+      </div>
+    </div>
+
+    <!-- Vite entry -->
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
